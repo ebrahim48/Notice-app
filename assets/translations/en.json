@@ -1,0 +1,82 @@
+{
+  "app": {
+    "title": "Notice 101"
+  },
+  "notices": {
+    "title": "Notices",
+    "markAllRead": "Mark all read",
+    "unreadCount": "{} unread",
+    "listLabel": "Notice list"
+  },
+  "filters": {
+    "all": "All",
+    "unread": "Unread",
+    "exams": "Exams",
+    "classes": "Classes",
+    "general": "General"
+  },
+  "category": {
+    "exams": "Exams",
+    "classes": "Classes",
+    "general": "General"
+  },
+  "notice": {
+    "new": "New",
+    "unread": "Unread",
+    "read": "Read",
+    "attachment": "Attachment",
+    "tapToOpen": "Tap to open",
+    "tapToClose": "Tap to close"
+  },
+  "time": {
+    "justNow": "Just now",
+    "minutesAgo": "{} min ago",
+    "hoursAgo": "{} h ago",
+    "yesterday": "Yesterday"
+  },
+  "states": {
+    "emptyTitle": "No notices yet",
+    "emptyMessage": "New notices from your school show up here",
+    "caughtUpTitle": "You're all caught up",
+    "caughtUpMessage": "No unread notices right now. Nice work!",
+    "categoryEmptyTitle": "Nothing here yet",
+    "categoryEmptyMessage": "There are no notices in this category.",
+    "errorTitle": "Couldn't load notices",
+    "errorNetwork": "Check your connection and try again.",
+    "errorServer": "Something went wrong on our side. Please try again."
+  },
+  "actions": {
+    "retry": "Retry",
+    "undo": "Undo"
+  },
+  "snack": {
+    "markReadFailed": "Couldn't mark as read",
+    "markUnreadFailed": "Couldn't mark as unread",
+    "markAllFailed": "Couldn't mark all as read",
+    "refreshFailed": "Couldn't refresh notices",
+    "markedRead": "Marked as read",
+    "markedUnread": "Marked as unread",
+    "linkFailed": "Couldn't open the link"
+  },
+  "swipe": {
+    "markRead": "Mark as read",
+    "markUnread": "Mark as unread"
+  },
+  "menu": {
+    "more": "More options",
+    "language": "বাংলা",
+    "darkMode": "Dark mode",
+    "lightMode": "Light mode",
+    "debug": "Debug switches"
+  },
+  "debug": {
+    "title": "Debug switches",
+    "note": "Each switch fires once, then turns itself off.",
+    "failNextLoad": "Fail the next load",
+    "failNextLoadHint": "Pull to refresh or restart to see the error state.",
+    "failNextSave": "Fail the next save",
+    "failNextSaveHint": "Open a notice to see the rollback and Retry.",
+    "emptyNextLoad": "Empty the next load",
+    "emptyNextLoadHint": "Pull to refresh to see the empty state."
+  }
+}

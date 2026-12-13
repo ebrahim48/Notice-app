@@ -1,0 +1,82 @@
+{
+  "app": {
+    "title": "নোটিশ ১০১"
+  },
+  "notices": {
+    "title": "নোটিশ",
+    "markAllRead": "সব পড়া হয়েছে",
+    "unreadCount": "{}টি অপঠিত",
+    "listLabel": "নোটিশের তালিকা"
+  },
+  "filters": {
+    "all": "সব",
+    "unread": "অপঠিত",
+    "exams": "পরীক্ষা",
+    "classes": "ক্লাস",
+    "general": "সাধারণ"
+  },
+  "category": {
+    "exams": "পরীক্ষা",
+    "classes": "ক্লাস",
+    "general": "সাধারণ"
+  },
+  "notice": {
+    "new": "নতুন",
+    "unread": "অপঠিত",
+    "read": "পঠিত",
+    "attachment": "সংযুক্তি",
+    "tapToOpen": "খুলতে ট্যাপ করুন",
+    "tapToClose": "বন্ধ করতে ট্যাপ করুন"
+  },
+  "time": {
+    "justNow": "এইমাত্র",
+    "minutesAgo": "{} মিনিট আগে",
+    "hoursAgo": "{} ঘণ্টা আগে",
+    "yesterday": "গতকাল"
+  },
+  "states": {
+    "emptyTitle": "এখনো কোনো নোটিশ নেই",
+    "emptyMessage": "আপনার স্কুলের নতুন নোটিশ এখানে দেখা যাবে",
+    "caughtUpTitle": "সব নোটিশ পড়া শেষ",
+    "caughtUpMessage": "এই মুহূর্তে কোনো অপঠিত নোটিশ নেই। দারুণ!",
+    "categoryEmptyTitle": "এখানে এখনো কিছু নেই",
+    "categoryEmptyMessage": "এই বিভাগে কোনো নোটিশ নেই।",
+    "errorTitle": "নোটিশ লোড করা যায়নি",
+    "errorNetwork": "ইন্টারনেট সংযোগ দেখে আবার চেষ্টা করুন।",
+    "errorServer": "আমাদের দিকে একটি সমস্যা হয়েছে। আবার চেষ্টা করুন।"
+  },
+  "actions": {
+    "retry": "আবার চেষ্টা",
+    "undo": "ফিরিয়ে নিন"
+  },
+  "snack": {
+    "markReadFailed": "পড়া হিসেবে চিহ্নিত করা যায়নি",
+    "markUnreadFailed": "অপঠিত হিসেবে চিহ্নিত করা যায়নি",
+    "markAllFailed": "সব পড়া হিসেবে চিহ্নিত করা যায়নি",
+    "refreshFailed": "নোটিশ রিফ্রেশ করা যায়নি",
+    "markedRead": "পড়া হিসেবে চিহ্নিত হয়েছে",
+    "markedUnread": "অপঠিত হিসেবে চিহ্নিত হয়েছে",
+    "linkFailed": "লিংকটি খোলা যায়নি"
+  },
+  "swipe": {
+    "markRead": "পড়া হয়েছে",
+    "markUnread": "অপঠিত করুন"
+  },
+  "menu": {
+    "more": "আরও অপশন",
+    "language": "English",
+    "darkMode": "ডার্ক মোড",
+    "lightMode": "লাইট মোড",
+    "debug": "ডিবাগ সুইচ"
+  },
+  "debug": {
+    "title": "ডিবাগ সুইচ",
+    "note": "প্রতিটি সুইচ একবার কাজ করে, তারপর নিজে থেকেই বন্ধ হয়ে যায়।",
+    "failNextLoad": "পরের লোড ব্যর্থ করুন",
+    "failNextLoadHint": "এরর অবস্থা দেখতে টেনে রিফ্রেশ করুন বা অ্যাপ আবার চালু করুন।",
+    "failNextSave": "পরের সেভ ব্যর্থ করুন",
+    "failNextSaveHint": "রোলব্যাক ও আবার চেষ্টা দেখতে একটি নোটিশ খুলুন।",
+    "emptyNextLoad": "পরের লোড খালি করুন",
+    "emptyNextLoadHint": "খালি অবস্থা দেখতে টেনে রিফ্রেশ করুন।"
+  }
+}
